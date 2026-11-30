@@ -3,221 +3,249 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ZeroDev - Desarrollo web profesional desde cero. Sitios estáticos rápidos, seguros y sin complicaciones.">
-  <title>ZeroDev | Desarrollo Web Desde Cero</title>
-  <!-- Variables base (las originales) -->
-  <link rel="stylesheet" href="css/zero-variables.css">
-  <!-- Nuevo archivo de estilos principal con paleta azul -->
-  <link rel="stylesheet" href="css/estilos-azul.css">
+  <meta name="description" content="ZeroDev - Sitios web estáticos rápidos, seguros y sin complicaciones. Desarrollo web profesional para emprendedores.">
+  <title>ZeroDev | Desarrollo Web Sin Complicaciones</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2d5c3a',
+            brandHover: '#1f4528',
+          }
+        }
+      }
+    }
+  </script>
 </head>
-<body>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
   <!-- Navegación -->
-  <nav class="nav-zero">
-    <div class="container">
-      <a href="/" class="nav-logo"><span>Zero</span>Dev</a>
-      <ul class="nav-links">
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#precios">Precios</a></li>
-        <li><a href="/portafolio/">Proyectos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+  <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md border-b border-gray-100 z-50">
+    <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="/" class="text-xl font-bold text-gray-900">Zero<span class="text-brand">Dev</span></a>
+      <ul class="hidden md:flex gap-6 text-sm font-medium text-gray-600">
+        <li><a href="#servicios" class="hover:text-brand transition-colors">Servicios</a></li>
+        <li><a href="#portafolio" class="hover:text-brand transition-colors">Portafolio</a></li>
+        <li><a href="#precios" class="hover:text-brand transition-colors">Precios</a></li>
+        <li><a href="#contacto" class="hover:text-brand transition-colors">Contacto</a></li>
       </ul>
     </div>
   </nav>
 
   <!-- Hero -->
-  <section class="hero-landing" id="inicio">
-    <div class="hero-content">
-      <span class="badge">🚀 Desde cero hasta el deploy</span>
-      <h1>
-        Tu sitio web<br>
-        <span class="zero">sin complicaciones</span>
-      </h1>
-      <p class="hero-subtitle">
-        Sitios estáticos profesionales: rápidos, seguros y sin mantenimiento. 
-        Perfectos para emprendedores que quieren resultados, no dolores de cabeza.
+  <section class="pt-32 pb-20 px-6 text-center max-w-4xl mx-auto">
+    <span class="inline-block bg-green-50 text-brand px-3 py-1 rounded-full text-sm font-medium mb-6 border border-green-100">
+      🚀 Desde cero hasta el deploy
+    </span>
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 leading-tight mb-6">
+      Tu sitio web<br>
+      <span class="text-brand">sin complicaciones</span>
+    </h1>
+    <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+      Sitios estáticos profesionales: rápidos, seguros y sin mantenimiento. 
+      Perfectos para emprendedores que quieren resultados, no dolores de cabeza.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#precios" class="bg-brand text-white px-8 py-3 rounded-lg font-medium hover:bg-brandHover transition-colors">Ver planes y precios</a>
+      <a href="#portafolio" class="border border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-medium hover:bg-gray-50 transition-colors">Ver nuestro trabajo</a>
+    </div>
+  </section>
+
+  <!-- Puente a ZeroApp -->
+  <section class="bg-gray-50 py-12 border-y border-gray-100">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-xl font-semibold text-gray-900 mb-2">¿Necesitas guardar datos y gestionar usuarios?</h2>
+      <p class="text-gray-600 mb-4 text-sm">
+        ZeroDev construye sitios informativos. Si tu proyecto necesita login, base de datos o un sistema backend complejo, esa es otra liga.
       </p>
-      <div class="hero-cta">
-        <a href="#precios" class="btn btn-primary">Ver planes y precios</a>
-        <a href="/portafolio/" class="btn btn-secondary">Ver nuestro trabajo</a>
-      </div>
+      <a href="https://zeroapp.zenzori.cl" class="inline-flex items-center text-brand font-semibold hover:underline">
+        Conoce ZeroApp (Sistemas funcionales) →
+      </a>
     </div>
   </section>
 
   <!-- Problemas que resolvemos -->
-  <section class="section problems" id="problemas">
-    <div class="container">
-      <h2 style="text-align: center; font-size: 1.8rem; margin-bottom: var(--space-md);">
-        ¿Te suena familiar?
-      </h2>
-      <p style="text-align: center; color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
-        Muchos emprendedores enfrentan estos problemas con sus sitios web:
-      </p>
-      
-      <div class="problems-grid">
-        <div class="problem-card card">
-          <div class="problem-icon">🐌</div>
-          <h3>Lento como una tortuga</h3>
-          <p>WordPress con 20 plugins que tardan 5 segundos en cargar</p>
-        </div>
-        <div class="problem-card card">
-          <div class="problem-icon">😰</div>
-          <h3>Hackeado otra vez</h3>
-          <p>Actualizaciones constantes y miedo de que se caiga todo</p>
-        </div>
-        <div class="problem-card card">
-          <div class="problem-icon">💸</div>
-          <h3>Hosting caro</h3>
-          <p>Pagás por recursos que no usás solo "por si acaso"</p>
-        </div>
-        <div class="problem-card card">
-          <div class="problem-icon">🤯</div>
-          <h3>Demasiado complejo</h3>
-          <p>Necesitás un PhD para cambiar una coma en el texto</p>
-        </div>
+  <section class="py-20 px-6 max-w-4xl mx-auto" id="servicios">
+    <h2 class="text-2xl font-bold text-center mb-12">¿Te suena familiar?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-gray-50 p-6 rounded-xl border border-gray-100">
+        <div class="text-3xl mb-3">🐌</div>
+        <h3 class="font-semibold text-gray-900 mb-1">Lento como una tortuga</h3>
+        <p class="text-sm text-gray-600">WordPress con 20 plugins que tardan 5 segundos en cargar.</p>
+      </div>
+      <div class="bg-gray-50 p-6 rounded-xl border border-gray-100">
+        <div class="text-3xl mb-3">😰</div>
+        <h3 class="font-semibold text-gray-900 mb-1">Hackeado otra vez</h3>
+        <p class="text-sm text-gray-600">Actualizaciones constantes y miedo de que se caiga todo.</p>
+      </div>
+      <div class="bg-gray-50 p-6 rounded-xl border border-gray-100">
+        <div class="text-3xl mb-3">💸</div>
+        <h3 class="font-semibold text-gray-900 mb-1">Hosting caro</h3>
+        <p class="text-sm text-gray-600">Pagás por recursos que no usás solo "por si acaso".</p>
+      </div>
+      <div class="bg-gray-50 p-6 rounded-xl border border-gray-100">
+        <div class="text-3xl mb-3">🤯</div>
+        <h3 class="font-semibold text-gray-900 mb-1">Demasiado complejo</h3>
+        <p class="text-sm text-gray-600">Necesitás un PhD para cambiar una coma en el texto.</p>
       </div>
     </div>
   </section>
 
   <!-- Solución -->
-  <section class="section solution" id="servicios">
-    <div class="container">
-      <div class="solution-header">
-        <h2>La solución: <span style="color: var(--primary-color);">sitios estáticos</span></h2>
-        <p>
-          Tecnología moderna que usan Netflix, Nike y Vercel. 
-          Ahora disponible para tu negocio, sin costos enterprise.
+  <section class="bg-gray-50 py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-2xl font-bold text-gray-900 mb-4">La solución: <span class="text-brand">sitios estáticos</span></h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">
+          Tecnología moderna que usan Netflix y Vercel. Ahora disponible para tu negocio, sin costos enterprise.
         </p>
       </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl border border-gray-100">
+          <div class="text-2xl mb-3">⚡</div>
+          <h3 class="font-semibold text-brand mb-2">Velocidad extrema</h3>
+          <p class="text-sm text-gray-600">Carga en menos de 1 segundo. Google te ama.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl border border-gray-100">
+          <div class="text-2xl mb-3">🛡️</div>
+          <h3 class="font-semibold text-brand mb-2">Seguridad real</h3>
+          <p class="text-sm text-gray-600">Sin base de datos = nada que hackear.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl border border-gray-100">
+          <div class="text-2xl mb-3">🔧</div>
+          <h3 class="font-semibold text-brand mb-2">Sin mantenimiento</h3>
+          <p class="text-sm text-gray-600">No hay plugins que actualizar. Una vez online, funciona.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl border border-gray-100">
+          <div class="text-2xl mb-3">📈</div>
+          <h3 class="font-semibold text-brand mb-2">SEO nativo</h3>
+          <p class="text-sm text-gray-600">Código limpio que Google indexa perfecto.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl border border-gray-100">
+          <div class="text-2xl mb-3">💰</div>
+          <h3 class="font-semibold text-brand mb-2">Hosting económico</h3>
+          <p class="text-sm text-gray-600">Funciona en cualquier hosting. Ahorra dinero mensual.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl border border-gray-100">
+          <div class="text-2xl mb-3">✏️</div>
+          <h3 class="font-semibold text-brand mb-2">Fácil de editar</h3>
+          <p class="text-sm text-gray-600">Cambios simples. No necesitas ser programador.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-      <div class="features-grid">
-        <div class="feature-card card">
-          <div class="feature-icon">⚡</div>
-          <h3>Velocidad extrema</h3>
-          <p>Carga en menos de 1 segundo. Google te ama y tus clientes no se van.</p>
+  <!-- Portafolio (Arreglado) -->
+  <section class="py-20 px-6 max-w-4xl mx-auto" id="portafolio">
+    <h2 class="text-2xl font-bold text-center mb-12">Proyectos Destacados</h2>
+    
+    <!-- Caso de Nutrir -->
+    <div class="bg-white border border-gray-200 rounded-xl p-6 md:p-8 flex flex-col md:flex-row gap-8 items-center hover:shadow-md transition-shadow">
+      <div class="w-full md:w-1/3 bg-gray-50 rounded-lg h-48 flex items-center justify-center text-5xl border border-gray-100">
+        🥗
+      </div>
+      <div class="w-full md:w-2/3">
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Plataforma Nutrir (ZeroApp)</h3>
+        <p class="text-gray-600 text-sm mb-4">
+          Un proyecto integral de backend y sistema funcional. Construimos la arquitectura completa con autenticación, base de datos segura para historial clínico, gestión de pacientes y panel de administración. 
+          <br><span class="text-brand font-medium mt-1 inline-block">Un caso de ZeroApp →</span>
+        </p>
+        <div class="flex gap-2 mb-6">
+          <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded">Next.js</span>
+          <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded">Supabase</span>
+          <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded">Vercel</span>
         </div>
-        <div class="feature-card card">
-          <div class="feature-icon">🛡️</div>
-          <h3>Seguridad real</h3>
-          <p>Sin base de datos = nada que hackear. Duermes tranquilo.</p>
-        </div>
-        <div class="feature-card card">
-          <div class="feature-icon">🔧</div>
-          <h3>Sin mantenimiento</h3>
-          <p>No hay plugins que actualizar. Una vez online, funciona para siempre.</p>
-        </div>
-        <div class="feature-card card">
-          <div class="feature-icon">📈</div>
-          <h3>SEO nativo</h3>
-          <p>Código limpio que Google indexa perfecto. Presencia en buscadores.</p>
-        </div>
-        <div class="feature-card card">
-          <div class="feature-icon">💰</div>
-          <h3>Hosting económico</h3>
-          <p>Funciona en cualquier hosting compartido. Ahorra dinero mensual.</p>
-        </div>
-        <div class="feature-card card">
-          <div class="feature-icon">✏️</div>
-          <h3>Fácil de editar</h3>
-          <p>Cambios simples en texto plano. No necesitas ser programador.</p>
-        </div>
+        <a href="https://zeroapp.zenzori.cl" class="text-brand font-medium hover:underline text-sm">Ver más sobre sistemas funcionales →</a>
       </div>
     </div>
   </section>
 
   <!-- Precios -->
-  <section class="section pricing" id="precios">
-    <div class="container">
-      <h2 style="text-align: center; font-size: 2rem; margin-bottom: var(--space-md);">
-        Inversión clara, sin sorpresas
-      </h2>
-      <p style="text-align: center; color: var(--text-secondary); max-width: 600px; margin: 0 auto var(--space-xl);">
-        Todo incluido: diseño, desarrollo, optimización SEO básica y entrega en 48-72 horas.
-      </p>
+  <section class="bg-gray-50 py-20 px-6" id="precios">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-2xl font-bold text-gray-900 mb-2">Inversión clara, sin sorpresas</h2>
+        <p class="text-gray-600">Diseño, desarrollo, optimización SEO básica y entrega en 48-72 horas.</p>
+      </div>
 
-      <div class="pricing-grid">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <!-- Plan Básico -->
-        <div class="pricing-card card">
-          <div class="pricing-header">
-            <div class="pricing-name">Landing Express</div>
-            <div class="pricing-price">$100.000<span>CLP</span></div>
-          </div>
-          <ul class="pricing-features">
-            <li>1 página optimizada</li>
-            <li>Hasta 5 secciones</li>
-            <li>Formulario de contacto</li>
-            <li>Responsive (móvil/tablet)</li>
-            <li>SEO básico</li>
-            <li>Entrega 24-48 horas</li>
+        <div class="bg-white border border-gray-200 rounded-xl p-6 text-left flex flex-col">
+          <h3 class="text-lg font-bold text-gray-900">Landing Express</h3>
+          <p class="text-sm text-gray-500 mt-1 mb-4">Para validar rápido.</p>
+          <p class="text-3xl font-bold text-brand mb-6">$100.000<span class="text-sm font-normal text-gray-500"> CLP</span></p>
+          <ul class="text-sm text-gray-600 space-y-3 mb-8 flex-grow">
+            <li class="flex items-center gap-2">✓ 1 página optimizada</li>
+            <li class="flex items-center gap-2">✓ Hasta 5 secciones</li>
+            <li class="flex items-center gap-2">✓ Formulario de contacto</li>
+            <li class="flex items-center gap-2">✓ Responsive (móvil/tablet)</li>
+            <li class="flex items-center gap-2">✓ SEO básico</li>
+            <li class="flex items-center gap-2">✓ Entrega 24-48 horas</li>
           </ul>
-          <a href="#contacto" class="btn btn-secondary" style="width: 100%; justify-content: center;">Quiero este</a>
+          <a href="#contacto" class="block w-full text-center border border-gray-300 text-gray-700 px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors">Quiero este</a>
         </div>
 
-        <!-- Plan Destacado -->
-        <div class="pricing-card card featured">
-          <div class="pricing-header">
-            <div class="pricing-name">ZeroDev Pro</div>
-            <div class="pricing-price">$350.000<span>CLP</span></div>
-          </div>
-          <ul class="pricing-features">
-            <li>Landing + Portafolio integrados</li>
-            <li>Hasta 5 páginas</li>
-            <li>Blog básico incluido</li>
-            <li>Animaciones profesionales</li>
-            <li>Formulario avanzado</li>
-            <li>Optimización completa</li>
-            <li>Entrega 5-7 días</li>
+        <!-- Plan Pro -->
+        <div class="bg-white border-2 border-brand rounded-xl p-6 text-left relative flex flex-col shadow-lg">
+          <div class="absolute top-0 right-0 bg-brand text-white text-xs font-bold px-3 py-1 rounded-bl-lg">MÁS POPULAR</div>
+          <h3 class="text-lg font-bold text-gray-900">ZeroDev Pro</h3>
+          <p class="text-sm text-gray-500 mt-1 mb-4">Tu presencia completa.</p>
+          <p class="text-3xl font-bold text-brand mb-6">$350.000<span class="text-sm font-normal text-gray-500"> CLP</span></p>
+          <ul class="text-sm text-gray-600 space-y-3 mb-8 flex-grow">
+            <li class="flex items-center gap-2">✓ Landing + Portafolio</li>
+            <li class="flex items-center gap-2">✓ Hasta 5 páginas</li>
+            <li class="flex items-center gap-2">✓ Blog básico incluido</li>
+            <li class="flex items-center gap-2">✓ Animaciones profesionales</li>
+            <li class="flex items-center gap-2">✓ Formulario avanzado</li>
+            <li class="flex items-center gap-2">✓ Entrega 5-7 días</li>
           </ul>
-          <a href="#contacto" class="btn btn-primary" style="width: 100%; justify-content: center;">Quiero este</a>
+          <a href="#contacto" class="block w-full text-center bg-brand text-white px-4 py-2 rounded-lg font-medium hover:bg-brandHover transition-colors">Quiero este</a>
         </div>
 
-        <!-- Plan Personalizado -->
-        <div class="pricing-card card">
-          <div class="pricing-header">
-            <div class="pricing-name">A medida</div>
-            <div class="pricing-price">$500.00+<span>CLP</span></div>
-          </div>
-          <ul class="pricing-features">
-            <li>Todo lo del plan Pro</li>
-            <li>Funcionalidades especiales</li>
-            <li>E-commerce básico</li>
-            <li>Integraciones (APIs)</li>
-            <li>Soporte 30 días</li>
-            <li>Presupuesto personalizado</li>
+        <!-- Plan A Medida -->
+        <div class="bg-white border border-gray-200 rounded-xl p-6 text-left flex flex-col">
+          <h3 class="text-lg font-bold text-gray-900">A medida</h3>
+          <p class="text-sm text-gray-500 mt-1 mb-4">Para proyectos únicos.</p>
+          <p class="text-3xl font-bold text-brand mb-6">$500.000+<span class="text-sm font-normal text-gray-500"> CLP</span></p>
+          <ul class="text-sm text-gray-600 space-y-3 mb-8 flex-grow">
+            <li class="flex items-center gap-2">✓ Todo lo del plan Pro</li>
+            <li class="flex items-center gap-2">✓ Funcionalidades especiales</li>
+            <li class="flex items-center gap-2">✓ E-commerce básico</li>
+            <li class="flex items-center gap-2">✓ Integraciones (APIs)</li>
+            <li class="flex items-center gap-2">✓ Soporte 30 días</li>
+            <li class="flex items-center gap-2">✓ Presupuesto personalizado</li>
           </ul>
-          <a href="#contacto" class="btn btn-secondary" style="width: 100%; justify-content: center;">Consultar</a>
+          <a href="#contacto" class="block w-full text-center border border-gray-300 text-gray-700 px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors">Consultar</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA Final -->
-  <section class="cta-final" id="contacto">
-    <div class="container">
-      <h2>¿Listo para tu sitio web?</h2>
-      <p>Llena un cuestionario y te envío un presupuesto en menos de 24 horas.</p>
-      <a href="mailto:zn.unitas@gmail.com?subject=Presupuesto%20ZeroDev&body=Hola%2C%20quiero%20un%20presupuesto%20para%20mi%20sitio%20web.%0A%0AMi%20nombre%3A%20%0AMi%20negocio%3A%20%0AQu%C3%A9%20necesito%3A%20" class="btn btn-dark">
-        Solicitar presupuesto gratis →
-      </a>
-      <p class="contact-note">
-        📧 zn.unitas@gmail.com | Respuesta garantizada en 24 horas hábiles
-      </p>
-    </div>
+  <!-- CTA Final / Contacto -->
+  <section class="py-20 px-6 max-w-4xl mx-auto text-center" id="contacto">
+    <h2 class="text-3xl font-bold text-gray-900 mb-4">¿Listo para tu sitio web?</h2>
+    <p class="text-gray-600 mb-8 max-w-xl mx-auto">
+      No necesitas tener todo resuelto. Agenda una llamada rápida de 20 minutos sin costo, me cuentas tu idea y te envío un presupuesto en menos de 24 horas.
+    </p>
+    <a href="mailto:contacto@zenzori.cl?subject=Presupuesto%20ZeroDev&body=Hola%2C%20quiero%20un%20presupuesto%20para%20mi%20sitio%20web.%0A%0AMi%20nombre%3A%20%0AMi%20negocio%3A%20%0AQu%C3%A9%20necesito%3A%20" class="inline-block bg-gray-900 text-white px-8 py-3 rounded-lg font-medium hover:bg-gray-800 transition-colors">
+      Solicitar presupuesto gratis →
+    </a>
+    <p class="text-sm text-gray-500 mt-6">
+      📧 contacto@zenzori.cl | Respuesta garantizada en 24 horas hábiles
+    </p>
   </section>
 
   <!-- Footer -->
-  <footer class="footer-zero">
-    <div class="container">
-      <p>
-        <span class="brand">ZeroDev</span> — Desde cero hasta el deploy
-      </p>
-      <p style="margin-top: var(--space-sm); font-size: 0.9rem;">
-        Un servicio desarrollado en colaboración con <strong>Ignis Group</strong>
-      </p>
-      <p style="margin-top: var(--space-md);">
-        <a href="/portafolio/" style="color: var(--text-muted);">Conoce nuestro trabajo</a> • 
-        <a href="#inicio" style="color: var(--text-muted);">Volver arriba</a>
-      </p>
-    </div>
+  <footer class="border-t border-gray-100 py-8 text-center text-sm text-gray-500">
+    <p>
+      <span class="font-bold text-brand">ZeroDev</span> — Desde cero hasta el deploy
+    </p>
+    <p class="mt-2 text-xs">
+      © 2026 Zenzori. Todos los derechos reservados.
+    </p>
   </footer>
+
 </body>
 </html>
